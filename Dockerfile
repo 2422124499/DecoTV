@@ -85,7 +85,7 @@ RUN mkdir -p /app/.cache/ffmpeg-downloads \
 # 切换到非特权用户
 USER nextjs
 
-EXPOSE 3000
+EXPOSE 3333
 
 # 使用自定义启动脚本，先预加载配置再启动服务器
 CMD ["node", "start.js"] 
