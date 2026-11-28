@@ -56,7 +56,7 @@ RUN apk add --no-cache ca-certificates ffmpeg \
 WORKDIR /app
 ENV NODE_ENV=production
 ENV HOSTNAME=0.0.0.0
-ENV PORT=3333
+ENV PORT=3000
 ENV DOCKER_ENV=true
 ENV FFMPEG_DOWNLOAD_DIR=/app/.cache/ffmpeg-downloads
 ENV BUILD_TIMESTAMP=${BUILD_TIMESTAMP}
@@ -85,7 +85,7 @@ RUN mkdir -p /app/.cache/ffmpeg-downloads \
 # 切换到非特权用户
 USER nextjs
 
-EXPOSE 3333
+EXPOSE 3000
 
 # 使用自定义启动脚本，先预加载配置再启动服务器
 CMD ["node", "start.js"] 
